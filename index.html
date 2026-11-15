@@ -1,55 +1,104 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="color-scheme" content="light">
 
-  <title>Acertos Online - Aqui está a melhor cotação do mercado</title>
+  <!-- SEO PRINCIPAL -->
+  <title>Acertos Online | Plataforma e Melhores Cotações</title>
 
-  <meta name="description" content="A Acertos Online oficial é confiável para apostas esportivas e jogos online. Cadastre-se na Acertos Online e acompanhe resultados em tempo real.">
-  <meta name="keywords" content="Acertos Club, acertos.club, acertos bets, acertos online, jogos online, apostas e resultados">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="Acesse a Acertos Online, conheça nossa plataforma, acompanhe jogos, resultados e conteúdos em uma experiência rápida e otimizada para celular.">
+
+  <meta name="keywords" content="Acertos Online, Acertos Club, Acertos Bets, Acertos Online oficial, jogos online, resultados, palpites">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Acertos Online">
 
   <link rel="canonical" href="https://acertosonline.com.br/">
-  <link rel="alternate" hreflang="pt-BR" href="https://superbancas.com.br/">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Acertos Online - Melhor Cotação do Mercado">
-  <meta property="og:description" content="Acesse a plataforma Acertos Online.">
-  <meta property="og:url" content="https://acertosonline.com.br/">
+  <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Acertos Online">
+  <meta property="og:title" content="Acertos Online | Plataforma e Melhores Cotações">
+  <meta property="og:description" content="Conheça a plataforma Acertos Online e acesse nossa experiência digital.">
+  <meta property="og:url" content="https://acertosonline.com.br/">
   <meta property="og:image" content="https://acertosonline.com.br/acertostela.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Acertos Online">
 
-  <!-- Favicon -->
-  <link rel="icon" href="acertostela.png" type="image/png">
-  <link rel="apple-touch-icon" href="acertostela.png">
-  <link rel="shortcut icon" href="acertostela.png" type="image/png">
+  <!-- TWITTER -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Acertos Online">
+  <meta name="twitter:description" content="Acesse a plataforma Acertos Online.">
+  <meta name="twitter:image" content="https://acertosonline.com.br/acertostela.png">
 
-  <!-- Preconnects -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- FAVICON -->
+  <link rel="icon" href="/acertostela.png" type="image/png">
+  <link rel="apple-touch-icon" href="/acertostela.png">
+
+  <!-- CONEXÕES ANTECIPADAS -->
   <link rel="preconnect" href="https://app.acertos.online" crossorigin>
+  <link rel="dns-prefetch" href="//app.acertos.online">
 
-  <!-- Preload da imagem do banner -->
-  <link rel="preload" as="image" href="acertos.png" fetchpriority="high">
+  <!-- PRELOAD DO BANNER -->
+  <link
+    rel="preload"
+    as="image"
+    href="/acertos.png"
+    fetchpriority="high"
+  >
 
-  <!-- Google Analytics -->
+  <!-- GOOGLE ANALYTICS -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-70QZPPYYF7"></script>
+
   <script>
     window.dataLayer = window.dataLayer || [];
+
     function gtag() {
       dataLayer.push(arguments);
     }
+
     gtag('js', new Date());
     gtag('config', 'G-70QZPPYYF7');
   </script>
 
+  <!-- DADOS ESTRUTURADOS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Acertos Online",
+    "url": "https://acertosonline.com.br/",
+    "description": "Plataforma digital Acertos Online.",
+    "inLanguage": "pt-BR"
+  }
+  </script>
+
+  <!-- CSS CRÍTICO -->
   <style>
     :root {
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+
+      color: #1a1a1a;
+      background: #101010;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+
       --primary: #25D366;
+      --dark: #101010;
     }
 
     *,
@@ -58,38 +107,136 @@
       box-sizing: border-box;
     }
 
-    html,
+    html {
+      min-height: 100%;
+      scroll-behavior: smooth;
+    }
+
     body {
+      min-height: 100%;
+      margin: 0;
+      overflow-x: hidden;
+      background: #f4f6f8;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    /* ==================================
+       PLATAFORMA PRINCIPAL
+    ================================== */
+
+    .section {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      height: 100svh;
+      min-height: 480px;
+      overflow: hidden;
+      background: #101010;
+      isolation: isolate;
+    }
+
+    #main-iframe {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      display: block;
       width: 100%;
       height: 100%;
-      margin: 0;
+      border: 0;
+      background: #101010;
     }
 
-    body {
-      font-family: 'Roboto', system-ui, sans-serif;
-      background: #f4f6f8;
-      color: #1a1a1a;
-      overflow: hidden;
-      height: 100vh;
-      height: 100dvh;
+    /* ==================================
+       CARREGAMENTO
+    ================================== */
+
+    .iframe-placeholder {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 24px;
+      color: #fff;
+      background: #101010;
+      text-align: center;
+      transition: opacity .3s ease, visibility .3s ease;
     }
 
-    /* BANNER EM TELA CHEIA */
+    .iframe-placeholder.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .spinner {
+      width: 42px;
+      height: 42px;
+      border: 4px solid rgba(255,255,255,.2);
+      border-top-color: #25D366;
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .loading-message {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .loading-help {
+      max-width: 320px;
+      color: #bbb;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .loading-link {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 20px;
+      border-radius: 8px;
+      color: #101010;
+      background: #25D366;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* ==================================
+       BANNER PROMOCIONAL
+    ================================== */
+
     #banner-overlay {
       position: fixed;
       inset: 0;
-      width: 100%;
-      height: 100vh;
-      height: 100dvh;
-      background: rgba(0, 0, 0, 0.92);
+      z-index: 9999;
       display: flex;
       align-items: center;
       justify-content: center;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
       padding: 20px;
-      z-index: 9999;
+      background: rgba(0,0,0,.94);
       opacity: 1;
       visibility: visible;
-      transition: opacity 0.5s ease, visibility 0.5s ease;
+      transition: opacity .3s ease, visibility .3s ease;
     }
 
     #banner-overlay.hidden {
@@ -100,150 +247,151 @@
 
     .banner-container {
       position: relative;
-      max-width: 95vw;
-      max-height: 90vh;
-      max-height: 90dvh;
       display: flex;
       align-items: center;
       justify-content: center;
+      max-width: 95vw;
+      max-height: 90dvh;
     }
 
-    /* Link clicável do banner */
     .banner-link {
       display: flex;
       align-items: center;
       justify-content: center;
       max-width: 100%;
-      max-height: 90vh;
       max-height: 90dvh;
-      cursor: pointer;
+      text-decoration: none;
     }
 
     #promo-banner {
       display: block;
-      max-width: 100%;
-      max-height: 85vh;
-      max-height: 85dvh;
       width: auto;
       height: auto;
+      max-width: 95vw;
+      max-height: 85dvh;
       object-fit: contain;
       border-radius: 12px;
-      box-shadow: 0 0 40px rgba(255, 215, 0, 0.6);
-      cursor: pointer;
+      box-shadow: 0 0 35px rgba(255,215,0,.35);
     }
 
-    /* Botão para fechar o banner */
     .close-banner-btn {
       position: absolute;
       top: -15px;
       right: -15px;
-      background: #ff0000;
-      color: white;
-      width: 45px;
-      height: 45px;
+      z-index: 10;
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      padding: 0;
+      border: 3px solid #fff;
       border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 30px;
+      color: #fff;
+      background: #e00000;
+      box-shadow: 0 4px 15px rgba(0,0,0,.5);
+      font-size: 29px;
       line-height: 1;
       cursor: pointer;
-      border: 3px solid #fff;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
-      z-index: 10001;
-      transition: transform 0.3s ease, background 0.3s ease;
-      user-select: none;
+      transition: transform .2s ease;
     }
 
     .close-banner-btn:hover {
-      transform: scale(1.1);
-      background: #cc0000;
+      transform: scale(1.08);
     }
 
-    /* Conteúdo principal */
-    .section {
-      width: 100%;
-      height: 100vh;
-      height: 100dvh;
-      position: relative;
+    .close-banner-btn:focus-visible,
+    .banner-link:focus-visible,
+    .fab-main:focus-visible,
+    .loading-link:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px;
     }
 
-    .iframe-placeholder {
-      position: absolute;
-      inset: 0;
-      background: #1a1a1a;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      color: #fff;
-      z-index: 2;
-      transition: opacity 0.4s ease;
-    }
+    /* ==================================
+       WHATSAPP
+    ================================== */
 
-    .iframe-placeholder.hidden {
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    .spinner {
-      width: 48px;
-      height: 48px;
-      border: 5px solid rgba(255, 255, 255, 0.2);
-      border-top-color: #fff;
-      border-radius: 50%;
-      animation: spin 1s linear infinite;
-      margin-bottom: 16px;
-    }
-
-    @keyframes spin {
-      to {
-        transform: rotate(360deg);
-      }
-    }
-
-    #main-iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: none;
-      z-index: 1;
-    }
-
-    /* Botão WhatsApp */
     .fab-container {
       position: fixed;
-      bottom: 20px;
-      right: 20px;
+      right: max(20px, env(safe-area-inset-right));
+      bottom: max(20px, env(safe-area-inset-bottom));
       z-index: 1000;
     }
 
     .fab-main {
       display: flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
-      background: #25D366;
-      color: #fff;
+      min-height: 48px;
       padding: 12px 18px;
       border-radius: 30px;
-      text-decoration: none;
+      color: #fff;
+      background: #25D366;
+      box-shadow: 0 4px 14px rgba(0,0,0,.25);
       font-size: 15px;
-      font-weight: bold;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-      transition: transform 0.2s ease;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .2s ease;
     }
 
     .fab-main:hover {
-      transform: scale(1.05);
+      transform: translateY(-2px);
     }
 
     .whatsapp-icon {
+      flex-shrink: 0;
       width: 22px;
       height: 22px;
       fill: currentColor;
-      flex-shrink: 0;
     }
+
+    /* ==================================
+       CONTEÚDO SEO
+    ================================== */
+
+    .seo-content {
+      position: relative;
+      padding: 36px 20px;
+      background: #fff;
+      color: #333;
+    }
+
+    .seo-inner {
+      width: 100%;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .seo-content h1 {
+      margin: 0 0 16px;
+      color: #171717;
+      font-size: clamp(23px, 4vw, 32px);
+      line-height: 1.25;
+    }
+
+    .seo-content h2 {
+      margin: 25px 0 10px;
+      font-size: 20px;
+    }
+
+    .seo-content p {
+      margin: 0 0 14px;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    .seo-footer {
+      padding: 20px;
+      color: #aaa;
+      background: #101010;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    /* ==================================
+       MOBILE
+    ================================== */
 
     @media (max-width: 480px) {
       #banner-overlay {
@@ -256,15 +404,38 @@
 
       #promo-banner {
         max-width: 92vw;
-        max-height: 80vh;
         max-height: 80dvh;
       }
 
       .close-banner-btn {
-        width: 40px;
-        height: 40px;
         top: -12px;
         right: -12px;
+        width: 40px;
+        height: 40px;
+      }
+
+      .fab-container {
+        right: 15px;
+        bottom: max(15px, env(safe-area-inset-bottom));
+      }
+
+      .seo-content {
+        padding: 28px 18px;
+      }
+    }
+
+    /* ==================================
+       REDUÇÃO DE MOVIMENTO
+    ================================== */
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
       }
     }
   </style>
@@ -272,66 +443,167 @@
 
 <body>
 
-  <!-- BANNER DE ABERTURA -->
-  <div id="banner-overlay" role="dialog" aria-label="Banner promocional">
+  <!-- ==================================
+       BANNER DE ABERTURA
+  ================================== -->
+
+  <div
+    id="banner-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="banner-title"
+  >
 
     <div class="banner-container">
 
-      <!-- O X fecha o banner sem abrir o link -->
+      <h2
+        id="banner-title"
+        style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0"
+      >
+        Acesse a Acertos Online
+      </h2>
+
       <button
         type="button"
         class="close-banner-btn"
         id="close-banner"
+        aria-label="Fechar banner promocional"
         title="Fechar banner"
-        aria-label="Fechar banner"
       >×</button>
 
-      <!-- Ao clicar na imagem, abre o link desejado -->
       <a
         class="banner-link"
         id="banner-link"
         href="https://app.acertos.club/pr/CRTgB0ZV"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Acessar Acertos Online"
+        aria-label="Acessar a plataforma Acertos Online"
       >
+
         <img
           id="promo-banner"
-          src="acertos.png"
-          alt="Acertos Online - Clique para acessar a plataforma"
+          src="/acertos.png"
+          alt="Banner promocional Acertos Online"
           fetchpriority="high"
+          decoding="async"
         >
+
       </a>
 
     </div>
+
   </div>
 
-  <!-- CONTEÚDO PRINCIPAL -->
-  <main>
-    <div class="section">
+  <!-- ==================================
+       CONTEÚDO PRINCIPAL
+  ================================== -->
 
-      <!-- Indicador de carregamento -->
-      <div id="placeholder" class="iframe-placeholder">
-        <div class="spinner"></div>
-        <div>Carregando SuperBancas...</div>
+  <main>
+
+    <section class="section" aria-label="Plataforma Acertos Online">
+
+      <!-- CARREGAMENTO -->
+      <div
+        id="placeholder"
+        class="iframe-placeholder"
+        role="status"
+        aria-live="polite"
+      >
+
+        <div class="spinner" id="spinner"></div>
+
+        <div class="loading-message" id="loading-message">
+          Carregando Acertos Online...
+        </div>
+
+        <div
+          class="loading-help"
+          id="loading-help"
+          hidden
+        >
+          A plataforma está demorando para responder.
+          Você pode tentar acessá-la diretamente.
+          <br>
+
+          <a
+            class="loading-link"
+            href="https://app.acertos.online/pr/JcsF2PpU"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Abrir plataforma
+          </a>
+
+        </div>
+
       </div>
 
-      <!-- Plataforma incorporada -->
+      <!-- IFRAME -->
       <iframe
         id="main-iframe"
         src="https://app.acertos.online/pr/JcsF2PpU"
+        title="Plataforma Acertos Online"
+        loading="eager"
         fetchpriority="high"
-        referrerpolicy="no-referrer-when-downgrade"
+        referrerpolicy="strict-origin-when-cross-origin"
         allow="clipboard-read; clipboard-write; fullscreen; autoplay; encrypted-media"
         sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-clipboard-read allow-clipboard-write"
-        title="Plataforma SuperBancas"
       ></iframe>
 
-    </div>
+    </section>
+
+    <!-- CONTEÚDO TEXTUAL INDEXÁVEL -->
+    <section class="seo-content" aria-labelledby="seo-title">
+
+      <div class="seo-inner">
+
+        <h1 id="seo-title">
+          Acertos Online: conheça nossa plataforma
+        </h1>
+
+        <p>
+          Bem-vindo à Acertos Online. Nossa plataforma oferece
+          acesso a uma experiência digital para acompanhar jogos,
+          conteúdos e informações relacionadas ao universo dos
+          palpites e entretenimento online.
+        </p>
+
+        <h2>Conheça a plataforma Acertos Online</h2>
+
+        <p>
+          Acesse nossa plataforma diretamente pelo site e conheça
+          os recursos disponíveis. A experiência foi preparada
+          para funcionar em computadores, tablets e celulares.
+        </p>
+
+        <h2>Acesso pelo celular</h2>
+
+        <p>
+          A Acertos Online pode ser acessada pelo navegador do
+          seu dispositivo. Utilize os canais oficiais de acesso
+          para conhecer a plataforma e seus serviços.
+        </p>
+
+      </div>
+
+    </section>
+
   </main>
 
-  <!-- BOTÃO WHATSAPP -->
+  <!-- ==================================
+       RODAPÉ
+  ================================== -->
+
+  <footer class="seo-footer">
+    <p>Acertos Online - Plataforma digital.</p>
+  </footer>
+
+  <!-- ==================================
+       WHATSAPP
+  ================================== -->
+
   <div class="fab-container">
+
     <a
       href="https://wa.me/5518982043426?text=Ol%C3%A1%20suporte%2C%20vim%20pelo%20site%20e%20preciso%20de%20ajuda"
       target="_blank"
@@ -339,6 +611,7 @@
       class="fab-main"
       aria-label="Falar com suporte no WhatsApp"
     >
+
       <svg
         class="whatsapp-icon"
         viewBox="0 0 24 24"
@@ -346,64 +619,129 @@
       >
         <path d="M20.52 3.48A11.87 11.87 0 0 0 12.05 0C5.46 0 .1 5.36.1 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.25-1.64a11.9 11.9 0 0 0 5.8 1.49h.01C18.65 23.85 24 18.49 24 11.9a11.85 11.85 0 0 0-3.48-8.42ZM12.06 21.8a9.88 9.88 0 0 1-5.03-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.82 9.82 0 0 1-1.51-5.25c0-5.44 4.43-9.87 9.88-9.87a9.8 9.8 0 0 1 6.98 2.9 9.8 9.8 0 0 1 2.89 6.99c0 5.45-4.43 9.83-9.9 9.83Zm5.42-7.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.5 1.7.64.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/>
       </svg>
+
       <span>Suporte</span>
+
     </a>
+
   </div>
 
+  <!-- ==================================
+       JAVASCRIPT OTIMIZADO
+  ================================== -->
+
   <script>
-    const bannerOverlay = document.getElementById('banner-overlay');
-    const closeBtn = document.getElementById('close-banner');
-    const iframe = document.getElementById('main-iframe');
-    const placeholder = document.getElementById('placeholder');
+    (() => {
 
-    // Fechar o banner
-    function closeBanner() {
-      bannerOverlay.classList.add('hidden');
+      'use strict';
 
-      setTimeout(() => {
-        bannerOverlay.style.display = 'none';
-      }, 550);
-    }
+      const bannerOverlay =
+        document.getElementById('banner-overlay');
 
-    // O botão X fecha o banner
-    closeBtn.addEventListener('click', function (event) {
-      event.preventDefault();
-      event.stopPropagation();
-      closeBanner();
-    });
+      const closeBtn =
+        document.getElementById('close-banner');
 
-    // Fechar com a tecla ESC
-    document.addEventListener('keydown', function (event) {
-      if (
-        event.key === 'Escape' &&
-        bannerOverlay.style.display !== 'none'
-      ) {
-        closeBanner();
+      const iframe =
+        document.getElementById('main-iframe');
+
+      const placeholder =
+        document.getElementById('placeholder');
+
+      const spinner =
+        document.getElementById('spinner');
+
+      const loadingMessage =
+        document.getElementById('loading-message');
+
+      const loadingHelp =
+        document.getElementById('loading-help');
+
+      let iframeLoaded = false;
+      let bannerClosed = false;
+
+      // ==================================
+      // BANNER
+      // ==================================
+
+      function closeBanner() {
+
+        if (bannerClosed) return;
+
+        bannerClosed = true;
+
+        bannerOverlay.classList.add('hidden');
+
+        setTimeout(() => {
+
+          bannerOverlay.style.display = 'none';
+
+        }, 350);
+
       }
-    });
 
-    // O clique na imagem abre o link em nova aba.
-    // O comportamento é realizado diretamente pelo link HTML.
+      closeBtn.addEventListener('click', closeBanner);
 
-    // Quando a plataforma carregar, esconder o indicador
-    iframe.addEventListener('load', function () {
-      placeholder.classList.add('hidden');
+      // ESC FECHA O BANNER
 
-      setTimeout(() => {
-        placeholder.style.display = 'none';
-      }, 400);
-    });
+      document.addEventListener('keydown', (event) => {
 
-    // Fallback: esconder o indicador após 8 segundos
-    setTimeout(function () {
-      if (!placeholder.classList.contains('hidden')) {
+        if (
+          event.key === 'Escape' &&
+          !bannerClosed
+        ) {
+
+          closeBanner();
+
+        }
+
+      });
+
+      // FOCO INICIAL NO BOTÃO DE FECHAR
+
+      closeBtn.focus({ preventScroll: true });
+
+      // ==================================
+      // IFRAME
+      // ==================================
+
+      function hidePlaceholder() {
+
+        if (iframeLoaded) return;
+
+        iframeLoaded = true;
+
         placeholder.classList.add('hidden');
 
         setTimeout(() => {
+
           placeholder.style.display = 'none';
-        }, 400);
+
+        }, 350);
+
       }
-    }, 8000);
+
+      iframe.addEventListener('load', hidePlaceholder);
+
+      // ==================================
+      // FALLBACK DE CARREGAMENTO
+      // ==================================
+
+      setTimeout(() => {
+
+        if (!iframeLoaded) {
+
+          spinner.style.display = 'none';
+
+          loadingMessage.textContent =
+            'A plataforma está demorando para responder.';
+
+          loadingHelp.hidden = false;
+
+        }
+
+      }, 12000);
+
+    })();
   </script>
 
 </body>
